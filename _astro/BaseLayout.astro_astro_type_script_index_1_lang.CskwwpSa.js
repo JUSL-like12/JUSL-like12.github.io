@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/cases.C3MhoIHH.js","_astro/preload-helper.C_TS3VOc.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper.C_TS3VOc.js";document.querySelector(`[data-cases-swiper]`)&&e(()=>import(`./cases.C3MhoIHH.js`),__vite__mapDeps([0,1]));
